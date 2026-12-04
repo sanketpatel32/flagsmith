@@ -1,5 +1,19 @@
 # Changelog
 
+## [2.298.0](https://github.com/Flagsmith/flagsmith/compare/v2.297.1...v2.298.0) (2026-12-04)
+
+
+### Features
+
+* Exclude verified Edge Proxy requests from API usage tracking ([#8407](https://github.com/Flagsmith/flagsmith/issues/8407)) ([6a650a2](https://github.com/Flagsmith/flagsmith/commit/6a650a2f020a32b2d2b391d58c752a18dcffe92b))
+
+
+### Bug Fixes
+
+* **Audit:** Time out slow audit log searches ([#8847](https://github.com/Flagsmith/flagsmith/issues/8847)) ([8564a4d](https://github.com/Flagsmith/flagsmith/commit/8564a4da46a967e5e71a338fb7219fdca3290a1f))
+* **Experimentation:** Reject exposure events without an identifier ([#9246](https://github.com/Flagsmith/flagsmith/issues/9246)) ([175b117](https://github.com/Flagsmith/flagsmith/commit/175b1172f0bb9ce6290ddfff6ad025b9ee1e1335))
+* **SSO:** Entering an email address at sign-in contacts an unrelated website ([#9241](https://github.com/Flagsmith/flagsmith/issues/9241)) ([6917bd2](https://github.com/Flagsmith/flagsmith/commit/6917bd29b6f8caec7eb2ae7c8f29feaf788fc5fd))
+
 ## [2.297.1](https://github.com/Flagsmith/flagsmith/compare/v2.297.0...v2.297.1) (2026-12-03)
 
 
